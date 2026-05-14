@@ -1,0 +1,154 @@
+<resources>
+    <string name="app_name">रक्षा कवच</string>
+    <string name="personnel_dashboard">कार्मिक डैशबोर्ड</string>
+    <string name="welcome_back">वापसी पर स्वागत है, %1$s 👋</string>
+    <string name="safety_compliance_optimal">आपका सुरक्षा अनुपालन वर्तमान में इष्टतम है। अपनी निर्धारित पारियों के लिए प्रोटोकॉल बनाए रखें।</string>
+    <string name="safety_score">सुरक्षा स्कोर</string>
+    <string name="assigned_tasks">सौंपे गए कार्य</string>
+    <string name="daily_safety_drill">दैनिक सुरक्षा अभ्यास</string>
+    <string name="complete_quiz_badges">अपनी सुरक्षा प्रमाणन बनाए रखने और बैज अर्जित करने के लिए आज की प्रश्नोत्तरी पूरी करें।</string>
+    <string name="start_now">अभी शुरू करें</string>
+    <string name="home">होम</string>
+    <string name="tasks">कार्य</string>
+    <string name="quiz">प्रश्नोत्तरी</string>
+    <string name="profile">प्रोफ़ाइल</string>
+    <string name="select_language">भाषा चुनें</string>
+    <string name="choose_language_desc">सुरक्षा निर्देशों के लिए अपनी पसंदीदा भाषा चुनें।</string>
+    <string name="continue_btn">जारी रखें</string>
+    <string name="yes">हाँ</string>
+    <string name="no">नहीं</string>
+    <string name="mandatory_check">अनिवार्य सुरक्षा जाँच</string>
+    <string name="step_x_of_y">चरण %1$d का %2$d</string>
+    <string name="risk_warning_title">गंभीर जोखिम चेतावनी</string>
+    <string name="risk_warning_desc">\'%1$s\' को छोड़ना चोट या उपकरण क्षति का महत्वपूर्ण जोखिम पैदा करता है। आपके सुरक्षा स्कोर में कटौती की जाएगी।</string>
+    <string name="understood">समझ गया</string>
+    <string name="go_back">पीछे जाएं</string>
+    <string name="task_completed">कार्य पूरा हुआ!</string>
+    <string name="take_quiz_now">अभी प्रश्नोत्तरी लें</string>
+    <string name="later">बाद में</string>
+    <string name="incident_logging">घटना लॉगिंग</string>
+    <string name="log_new_incident">नई घटना दर्ज करें</string>
+    <string name="description">विवरण</string>
+    <string name="category">श्रेणी</string>
+    <string name="submit_report">रिपोर्ट जमा करें</string>
+    <string name="recent_reports">हाल की रिपोर्ट</string>
+    <string name="add_task_title">सुरक्षा कार्य जोड़ें</string>
+    <string name="add">जोड़ें</string>
+    <string name="cancel">रद्द करें</string>
+    <string name="next_question">अगला प्रश्न</string>
+    <string name="finish_quiz">प्रश्नोत्तरी समाप्त करें</string>
+    <string name="quiz_completed">प्रश्नोत्तरी पूर्ण!</string>
+    <string name="quiz_score_msg">आपने %2$d में से %1$d अंक प्राप्त किए हैं। आपका सुरक्षा स्कोर तदनुसार अपडेट कर दिया गया है।</string>
+    <string name="finish">समाप्त करें</string>
+
+    <!-- कार्य के नाम -->
+    <string name="task_welding">वेल्डिंग</string>
+    <string name="task_height">ऊंचाई पर काम</string>
+    <string name="task_electrical">बिजली का काम</string>
+    <string name="task_concrete">कंक्रीट का काम</string>
+    <string name="task_excavation">खुदाई</string>
+
+    <!-- श्रेणियाँ -->
+    <string name="cat_industrial">औद्योगिक</string>
+    <string name="cat_safety">सुरक्षा</string>
+    <string name="cat_maintenance">रखरखाव</string>
+    <string name="cat_construction">निर्माण</string>
+    <string name="cat_infrastructure">बुनियादी ढांचा</string>
+
+    <!-- वेल्डिंग चरण -->
+    <string name="step_welding_1">वेल्डिंग हेलमेट पहनें</string>
+    <string name="step_welding_2">आग प्रतिरोधी दस्ताने पहनें</string>
+    <string name="step_welding_3">गैस कनेक्शन का निरीक्षण करें</string>
+    <string name="step_welding_4">फ्लैश स्क्रीन सेटअप करें</string>
+    <string name="step_welding_5">सुरक्षा जूते पहनें</string>
+
+    <!-- ऊंचाई चरण -->
+    <string name="step_height_1">सुरक्षा हार्नेस का निरीक्षण करें</string>
+    <string name="step_height_2">एंकर पॉइंट सुरक्षित करें</string>
+    <string name="step_height_3">मचान स्थिरता की जाँच करें</string>
+    <string name="step_height_4">हार्ड हैट पहनें</string>
+    <string name="step_height_5">ड्रॉप ज़ोन साफ़ करें</string>
+
+    <!-- बिजली के चरण -->
+    <string name="step_electrical_1">बिजली आपूर्ति अलग करें</string>
+    <string name="step_electrical_2">इन्सुलेटेड टूल्स का उपयोग करें</string>
+    <string name="step_electrical_3">ग्राउंडिंग की जाँच करें</string>
+    <string name="step_electrical_4">आर्क फ्लैश सूट पहनें</string>
+
+    <!-- कंक्रीट चरण -->
+    <string name="step_concrete_1">आंखों की सुरक्षा पहनें</string>
+    <string name="step_concrete_2">फॉर्मवर्क का निरीक्षण करें</string>
+    <string name="step_concrete_3">कंक्रीट वाइब्रेटर सेटअप करें</string>
+    <string name="step_concrete_4">रबर के दस्ताने पहनें</string>
+    <string name="step_concrete_5">डस्ट मास्क पहनें</string>
+
+    <!-- खुदाई चरण -->
+    <string name="step_excavation_1">मिट्टी की स्थिरता सत्यापित करें</string>
+    <string name="step_excavation_2">सुरक्षा बाधाएं स्थापित करें</string>
+    <string name="step_excavation_3">भूमिगत उपयोगिताओं को सत्यापित करें</string>
+    <string name="step_excavation_4">खाई शोरिंग का निरीक्षण करें</string>
+
+    <!-- यूआई लेबल -->
+    <string name="progress">प्रगति</string>
+    <string name="modules">%1$d/%2$d मॉड्यूल</string>
+    <string name="worker_placeholder">कार्यकर्ता</string>
+
+    <!-- घटना टैग -->
+    <string name="tag_fall">गिरना</string>
+    <string name="tag_slip">पैर फिसलना</string>
+    <string name="tag_equipment">उपकरण विफलता</string>
+    <string name="tag_electrical">विद्युत</string>
+    <string name="tag_other">अन्य</string>
+
+    <!-- प्रश्नोत्तरी सामग्री -->
+    <string name="quiz_q1">वेल्डिंग के लिए अपनी आंखों की सुरक्षा के लिए कौन सा गियर आवश्यक है?</string>
+    <string name="quiz_q1_o1">धूप का चश्मा</string>
+    <string name="quiz_q1_o2">वेल्डिंग हेलमेट</string>
+    <string name="quiz_q1_o3">सुरक्षा चश्मा</string>
+    <string name="quiz_q1_o4">कोई नहीं</string>
+
+    <string name="quiz_q2">आर्क वेल्डिंग में एक सामान्य जोखिम क्या है?</string>
+    <string name="quiz_q2_o1">अति-शीतदंश (Frostbite)</string>
+    <string name="quiz_q2_o2">बिजली का झटका</string>
+    <string name="quiz_q2_o3">डूबना</string>
+    <string name="quiz_q2_o4">गिरना</string>
+
+    <string name="quiz_q3">ऊंचाई पर काम शुरू करने से पहले आपको सबसे पहले क्या करना चाहिए?</string>
+    <string name="quiz_q3_o1">हार्नेस का निरीक्षण करें</string>
+    <string name="quiz_q3_o2">चढ़ना शुरू करें</string>
+    <string name="quiz_q3_o3">अपने पर्यवेक्षक को बुलाएं</string>
+    <string name="quiz_q3_o4">मौसम की जाँच करें</string>
+
+    <string name="quiz_q4">बिना हार्नेस के अधिकतम कितनी ऊंचाई की अनुमति है?</string>
+    <string name="quiz_q4_o1">10 मीटर</string>
+    <string name="quiz_q4_o2">0 मीटर</string>
+    <string name="quiz_q4_o3">5 मीटर</string>
+    <string name="quiz_q4_o4">2 मीटर</string>
+
+    <!-- बिजली प्रश्नोत्तरी -->
+    <string name="quiz_q_elec_1">विद्युत रखरखाव में पहला कदम क्या है?</string>
+    <string name="quiz_q_elec_1_o1">मरम्मत शुरू करें</string>
+    <string name="quiz_q_elec_1_o2">बिजली आपूर्ति अलग करें</string>
+    <string name="quiz_q_elec_1_o3">दोस्त को बुलाओ</string>
+    <string name="quiz_q_elec_1_o4">पानी का प्रयोग करें</string>
+
+    <string name="quiz_q_elec_2">बिजली के काम के लिए कौन सा उपकरण सुरक्षित है?</string>
+    <string name="quiz_q_elec_2_o1">स्टील के सरौता</string>
+    <string name="quiz_q_elec_2_o2">इन्सुलेटेड स्क्रूड्राइवर</string>
+    <string name="quiz_q_elec_2_o3">गीला कपड़ा</string>
+    <string name="quiz_q_elec_2_o4">नंगे हाथ</string>
+
+    <!-- कंक्रीट प्रश्नोत्तरी -->
+    <string name="quiz_q_conc_1">कंक्रीट के काम के दौरान आंखों की सुरक्षा का उपयोग क्यों करें?</string>
+    <string name="quiz_q_conc_1_o1">कूल दिखने के लिए</string>
+    <string name="quiz_q_conc_1_o2">सीमेंट की धूल/छीटों से बचाव के लिए</string>
+    <string name="quiz_q_conc_1_o3">धूप से बचाव</string>
+    <string name="quiz_q_conc_1_o4">कोई नहीं</string>
+
+    <!-- खुदाई प्रश्नोत्तरी -->
+    <string name="quiz_q_exca_1">खाई को ढहने से क्या रोकता है?</string>
+    <string name="quiz_q_exca_1_o1">खाई शोरिंग (Trench shoring)</string>
+    <string name="quiz_q_exca_1_o2">दूर खड़े रहना</string>
+    <string name="quiz_q_exca_1_o3">बाहर कूदना</string>
+    <string name="quiz_q_exca_1_o4">बारिश</string>
+</resources>

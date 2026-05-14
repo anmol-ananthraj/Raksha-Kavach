@@ -1,0 +1,154 @@
+<resources>
+    <string name="app_name">Raksha Kavach</string>
+    <string name="personnel_dashboard">Personnel Dashboard</string>
+    <string name="welcome_back">Welcome back, %1$s 👋</string>
+    <string name="safety_compliance_optimal">Your safety compliance is currently optimal. Maintain protocol for your scheduled shifts.</string>
+    <string name="safety_score">Safety Score</string>
+    <string name="assigned_tasks">Assigned Tasks</string>
+    <string name="daily_safety_drill">Daily Safety Drill</string>
+    <string name="complete_quiz_badges">Complete today\'s quiz to maintain your safety certification and earn badges.</string>
+    <string name="start_now">Start Now</string>
+    <string name="home">Home</string>
+    <string name="tasks">Tasks</string>
+    <string name="quiz">Quiz</string>
+    <string name="profile">Profile</string>
+    <string name="select_language">SELECT LANGUAGE</string>
+    <string name="choose_language_desc">Choose your preferred language for safety instructions.</string>
+    <string name="continue_btn">CONTINUE</string>
+    <string name="yes">YES</string>
+    <string name="no">NO</string>
+    <string name="mandatory_check">Mandatory Safety Check</string>
+    <string name="step_x_of_y">Step %1$d of %2$d</string>
+    <string name="risk_warning_title">CRITICAL RISK WARNING</string>
+    <string name="risk_warning_desc">Skipping \'%1$s\' poses a significant risk of injury or equipment damage. Your safety score will be penalized.</string>
+    <string name="understood">UNDERSTOOD</string>
+    <string name="go_back">GO BACK</string>
+    <string name="task_completed">TASK COMPLETED!</string>
+    <string name="take_quiz_now">Take Quiz Now</string>
+    <string name="later">Later</string>
+    <string name="incident_logging">INCIDENT LOGGING</string>
+    <string name="log_new_incident">Log New Incident</string>
+    <string name="description">Description</string>
+    <string name="category">Category</string>
+    <string name="submit_report">SUBMIT REPORT</string>
+    <string name="recent_reports">Recent Reports</string>
+    <string name="add_task_title">Add Safety Task</string>
+    <string name="add">ADD</string>
+    <string name="cancel">CANCEL</string>
+    <string name="next_question">NEXT QUESTION</string>
+    <string name="finish_quiz">FINISH QUIZ</string>
+    <string name="quiz_completed">QUIZ COMPLETED!</string>
+    <string name="quiz_score_msg">You scored %1$d out of %2$d. Your safety score has been updated accordingly.</string>
+    <string name="finish">FINISH</string>
+
+    <!-- Task Names -->
+    <string name="task_welding">Welding</string>
+    <string name="task_height">Working at Height</string>
+    <string name="task_electrical">Electrical Work</string>
+    <string name="task_concrete">Concrete Work</string>
+    <string name="task_excavation">Excavation</string>
+
+    <!-- Task Categories -->
+    <string name="cat_industrial">Industrial</string>
+    <string name="cat_safety">Safety</string>
+    <string name="cat_maintenance">Maintenance</string>
+    <string name="cat_construction">Construction</string>
+    <string name="cat_infrastructure">Infrastructure</string>
+
+    <!-- Welding Steps -->
+    <string name="step_welding_1">Wear Welding Helmet</string>
+    <string name="step_welding_2">Wear Fire-Resistant Gloves</string>
+    <string name="step_welding_3">Inspect Gas Connections</string>
+    <string name="step_welding_4">Setup Flash Screens</string>
+    <string name="step_welding_5">Wear Safety Boots</string>
+
+    <!-- Height Steps -->
+    <string name="step_height_1">Inspect Safety Harness</string>
+    <string name="step_height_2">Secure Anchor Points</string>
+    <string name="step_height_3">Check Scaffolding Stability</string>
+    <string name="step_height_4">Wear Hard Hat</string>
+    <string name="step_height_5">Clear Drop Zone</string>
+
+    <!-- Electrical Steps -->
+    <string name="step_electrical_1">Isolate Power Supply</string>
+    <string name="step_electrical_2">Use Insulated Tools</string>
+    <string name="step_electrical_3">Check Grounding</string>
+    <string name="step_electrical_4">Wear Arc Flash Suit</string>
+
+    <!-- Concrete Steps -->
+    <string name="step_concrete_1">Wear Eye Protection</string>
+    <string name="step_concrete_2">Inspect Formwork</string>
+    <string name="step_concrete_3">Setup Concrete Vibrators</string>
+    <string name="step_concrete_4">Wear Rubber Gloves</string>
+    <string name="step_concrete_5">Wear Dust Mask</string>
+
+    <!-- Excavation Steps -->
+    <string name="step_excavation_1">Verify Soil Stability</string>
+    <string name="step_excavation_2">Setup Safety Barriers</string>
+    <string name="step_excavation_3">Verify Underground Utilities</string>
+    <string name="inspect_shoring">Inspect Trench Shoring</string>
+
+    <!-- UI Labels -->
+    <string name="progress">PROGRESS</string>
+    <string name="modules">%1$d/%2$d MODULES</string>
+    <string name="worker_placeholder">Worker</string>
+
+    <!-- Incident Tags -->
+    <string name="tag_fall">Fall</string>
+    <string name="tag_slip">Slip</string>
+    <string name="tag_equipment">Equipment Failure</string>
+    <string name="tag_electrical">Electrical</string>
+    <string name="tag_other">Other</string>
+
+    <!-- Quiz Content -->
+    <string name="quiz_q1">Which gear is essential for welding to protect your eyes?</string>
+    <string name="quiz_q1_o1">Sunglasses</string>
+    <string name="quiz_q1_o2">Welding Helmet</string>
+    <string name="quiz_q1_o3">Safety Goggles</string>
+    <string name="quiz_q1_o4">None</string>
+
+    <string name="quiz_q2">What is a common risk in arc welding?</string>
+    <string name="quiz_q2_o1">Frostbite</string>
+    <string name="quiz_q2_o2">Electric Shock</string>
+    <string name="quiz_q2_o3">Drowning</string>
+    <string name="quiz_q2_o4">Falling</string>
+
+    <string name="quiz_q3">What is the first thing you should do before starting work at height?</string>
+    <string name="quiz_q3_o1">Inspect the harness</string>
+    <string name="quiz_q3_o2">Start climbing</string>
+    <string name="quiz_q3_o3">Call your supervisor</string>
+    <string name="quiz_q3_o4">Check the weather</string>
+
+    <string name="quiz_q4">Maximum height allowed without a harness?</string>
+    <string name="quiz_q4_o1">10 meters</string>
+    <string name="quiz_q4_o2">0 meters</string>
+    <string name="quiz_q4_o3">5 meters</string>
+    <string name="quiz_q4_o4">2 meters</string>
+
+    <!-- Electrical Quiz -->
+    <string name="quiz_q_elec_1">What is the first step in electrical maintenance?</string>
+    <string name="quiz_q_elec_1_o1">Start repair</string>
+    <string name="quiz_q_elec_1_o2">Isolate power</string>
+    <string name="quiz_q_elec_1_o3">Call friend</string>
+    <string name="quiz_q_elec_1_o4">Use water</string>
+
+    <string name="quiz_q_elec_2">Which tool is safe for electrical work?</string>
+    <string name="quiz_q_elec_2_o1">Steel pliers</string>
+    <string name="quiz_q_elec_2_o2">Insulated screwdriver</string>
+    <string name="quiz_q_elec_2_o3">Wet cloth</string>
+    <string name="quiz_q_elec_2_o4">Bare hands</string>
+
+    <!-- Concrete Quiz -->
+    <string name="quiz_q_conc_1">Why use eye protection during concrete work?</string>
+    <string name="quiz_q_conc_1_o1">To look cool</string>
+    <string name="quiz_q_conc_1_o2">Protect from cement dust/splashes</string>
+    <string name="quiz_q_conc_1_o3">Sun protection</string>
+    <string name="quiz_q_conc_1_o4">None</string>
+
+    <!-- Excavation Quiz -->
+    <string name="quiz_q_exca_1">What prevents trench collapse?</string>
+    <string name="quiz_q_exca_1_o1">Trench shoring</string>
+    <string name="quiz_q_exca_1_o2">Standing far</string>
+    <string name="quiz_q_exca_1_o3">Jumping out</string>
+    <string name="quiz_q_exca_1_o4">Rain</string>
+</resources>

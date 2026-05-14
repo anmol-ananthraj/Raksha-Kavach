@@ -1,0 +1,154 @@
+<resources>
+    <string name="app_name">ರಕ್ಷಾ ಕವಚ</string>
+    <string name="personnel_dashboard">ಸಿಬ್ಬಂದಿ ಡ್ಯಾಶ್‌ಬೋರ್ಡ್</string>
+    <string name="welcome_back">ಮರಳಿ ಸ್ವಾಗತ, %1$s 👋</string>
+    <string name="safety_compliance_optimal">ನಿಮ್ಮ ಸುರಕ್ಷತಾ ಅನುಸರಣೆ ಪ್ರಸ್ತುತ ಉತ್ತಮವಾಗಿದೆ. ನಿಮ್ಮ ನಿಗದಿತ ಶಿಫ್ಟ್‌ಗಳಿಗಾಗಿ ಪ್ರೋಟೋಕಾಲ್ ಅನ್ನು ನಿರ್ವಹಿಸಿ.</string>
+    <string name="safety_score">ಸುರಕ್ಷತಾ ಸ್ಕೋರ್</string>
+    <string name="assigned_tasks">ನಿಯೋಜಿಸಲಾದ ಕೆಲಸಗಳು</string>
+    <string name="daily_safety_drill">ದೈನಂದಿನ ಸುರಕ್ಷತಾ ಡ್ರಿಲ್</string>
+    <string name="complete_quiz_badges">ನಿಮ್ಮ ಸುರಕ್ಷತಾ ಪ್ರಮಾಣೀಕರಣವನ್ನು ಕಾಪಾಡಿಕೊಳ್ಳಲು ಮತ್ತು ಬ್ಯಾಡ್ಜ್‌ಗಳನ್ನು ಗಳಿಸಲು ಇಂದಿನ ರಸಪ್ರಶ್ನೆಯನ್ನು ಪೂರ್ಣಗೊಳಿಸಿ.</string>
+    <string name="start_now">ಈಗ ಆರಂಭಿಸಿ</string>
+    <string name="home">ಹೋಮ್</string>
+    <string name="tasks">ಕೆಲಸಗಳು</string>
+    <string name="quiz">ರಸಪ್ರಶ್ನೆ</string>
+    <string name="profile">ಪ್ರೊಫೈಲ್</string>
+    <string name="select_language">ಭಾಷೆಯನ್ನು ಆರಿಸಿ</string>
+    <string name="choose_language_desc">ಸುರಕ್ಷತಾ ಸೂಚನೆಗಳಿಗಾಗಿ ನಿಮ್ಮ ಆದ್ಯತೆಯ ಭಾಷೆಯನ್ನು ಆರಿಸಿ.</string>
+    <string name="continue_btn">ಮುಂದುವರಿಸಿ</string>
+    <string name="yes">ಹೌದು</string>
+    <string name="no">ಇಲ್ಲ</string>
+    <string name="mandatory_check">ಕಡ್ಡಾಯ ಸುರಕ್ಷತಾ ತಪಾಸಣೆ</string>
+    <string name="step_x_of_y">ಹಂತ %1$d ರ %2$d</string>
+    <string name="risk_warning_title">ಗಂಭೀರ ಅಪಾಯದ ಎಚ್ಚರಿಕೆ</string>
+    <string name="risk_warning_desc">\'%1$s\' ಅನ್ನು ಬಿಟ್ಟುಬಿಡುವುದು ಗಾಯ ಅಥವಾ ಉಪಕರಣದ ಹಾನಿಯ ಗಮನಾರ್ಹ ಅಪಾಯವನ್ನು ಉಂಟುಮಾಡುತ್ತದೆ. ನಿಮ್ಮ ಸುರಕ್ಷತಾ ಸ್ಕೋರ್ ಅನ್ನು ದಂಡಿಸಲಾಗುತ್ತದೆ.</string>
+    <string name="understood">ಅರ್ಥವಾಯಿತು</string>
+    <string name="go_back">ಹಿಂದಕ್ಕೆ ಹೋಗಿ</string>
+    <string name="task_completed">ಕೆಲಸ ಪೂರ್ಣಗೊಂಡಿದೆ!</string>
+    <string name="take_quiz_now">ಈಗ ರಸಪ್ರಶ್ನೆ ತೆಗೆದುಕೊಳ್ಳಿ</string>
+    <string name="later">ನಂತರ</string>
+    <string name="incident_logging">ಘಟನೆ ದಾಖಲಿಸುವಿಕೆ</string>
+    <string name="log_new_incident">ಹೊಸ ಘಟನೆಯನ್ನು ದಾಖಲಿಸಿ</string>
+    <string name="description">ವಿವರಣೆ</string>
+    <string name="category">ವರ್ಗ</string>
+    <string name="submit_report">ವರದಿಯನ್ನು ಸಲ್ಲಿಸಿ</string>
+    <string name="recent_reports">ಇತ್ತೀಚಿನ ವರದಿಗಳು</string>
+    <string name="add_task_title">ಸುರಕ್ಷತಾ ಕೆಲಸವನ್ನು ಸೇರಿಸಿ</string>
+    <string name="add">ಸೇರಿಸಿ</string>
+    <string name="cancel">ರದ್ದುಮಾಡಿ</string>
+    <string name="next_question">ಮುಂದಿನ ಪ್ರಶ್ನೆ</string>
+    <string name="finish_quiz">ರಸಪ್ರಶ್ನೆ ಮುಕ್ತಾಯ</string>
+    <string name="quiz_completed">ರಸಪ್ರಶ್ನೆ ಪೂರ್ಣಗೊಂಡಿದೆ!</string>
+    <string name="quiz_score_msg">ನೀವು %2$d ರಲ್ಲಿ %1$d ಅಂಕಗಳನ್ನು ಗಳಿಸಿದ್ದೀರಿ. ನಿಮ್ಮ ಸುರಕ್ಷತಾ ಸ್ಕೋರ್ ಅನ್ನು ಅದರಂತೆ ನವೀಕರಿಸಲಾಗಿದೆ.</string>
+    <string name="finish">ಮುಕ್ತಾಯ</string>
+
+    <!-- ಕೆಲಸಗಳ ಹೆಸರುಗಳು -->
+    <string name="task_welding">ವೆಲ್ಡಿಂಗ್</string>
+    <string name="task_height">ಎತ್ತರದಲ್ಲಿ ಕೆಲಸ</string>
+    <string name="task_electrical">ವಿದ್ಯುತ್ ಕೆಲಸ</string>
+    <string name="task_concrete">ಕಾಂಕ್ರೀಟ್ ಕೆಲಸ</string>
+    <string name="task_excavation">ಅಗೆಯುವ ಕೆಲಸ</string>
+
+    <!-- ವರ್ಗಗಳು -->
+    <string name="cat_industrial">ಕೈಗಾರಿಕಾ</string>
+    <string name="cat_safety">ಸುರಕ್ಷತೆ</string>
+    <string name="cat_maintenance">ನಿರ್ವಹಣೆ</string>
+    <string name="cat_construction">ನಿರ್ಮಾಣ</string>
+    <string name="cat_infrastructure">ಮೂಲಸೌಕರ್ಯ</string>
+
+    <!-- ವೆಲ್ಡಿಂಗ್ ಹಂತಗಳು -->
+    <string name="step_welding_1">ವೆಲ್ಡಿಂಗ್ ಹೆಲ್ಮೆಟ್ ಧರಿಸಿ</string>
+    <string name="step_welding_2">ಬೆಂಕಿ ನಿರೋಧಕ ಕೈಗವಸುಗಳನ್ನು ಧರಿಸಿ</string>
+    <string name="step_welding_3">ಗ್ಯಾಸ್ ಸಂಪರ್ಕಗಳನ್ನು ಪರೀಕ್ಷಿಸಿ</string>
+    <string name="step_welding_4">ಫ್ಲ್ಯಾಶ್ ಸ್ಕ್ರೀನ್‌ಗಳನ್ನು ಅಳವಡಿಸಿ</string>
+    <string name="step_welding_5">ಸುರಕ್ಷತಾ ಬೂಟುಗಳನ್ನು ಧರಿಸಿ</string>
+
+    <!-- ಎತ್ತರದ ಹಂತಗಳು -->
+    <string name="step_height_1">ಸುರಕ್ಷತಾ ಹಾರ್ನೆಸ್ ಪರೀಕ್ಷಿಸಿ</string>
+    <string name="step_height_2">ಆಂಕರ್ ಪಾಯಿಂಟ್‌ಗಳನ್ನು ಭದ್ರಪಡಿಸಿ</string>
+    <string name="step_height_3">ಸಾರಿಗೆಯ ಸ್ಥಿರತೆಯನ್ನು ಪರೀಕ್ಷಿಸಿ</string>
+    <string name="step_height_4">ಹಾರ್ಡ್ ಹ್ಯಾಟ್ ಧರಿಸಿ</string>
+    <string name="step_height_5">ಡ್ರಾಪ್ ಝೋನ್ ಅನ್ನು ಸ್ವಚ್ಛಗೊಳಿಸಿ</string>
+
+    <!-- ವಿದ್ಯುತ್ ಹಂತಗಳು -->
+    <string name="step_electrical_1">ವಿದ್ಯುತ್ ಪೂರೈಕೆಯನ್ನು ಪ್ರತ್ಯೇಕಿಸಿ</string>
+    <string name="step_electrical_2">ಇನ್ಸುಲೇಟೆಡ್ ಪರಿಕರಗಳನ್ನು ಬಳಸಿ</string>
+    <string name="step_electrical_3">ಗ್ರೌಂಡಿಂಗ್ ಅನ್ನು ಪರೀಕ್ಷಿಸಿ</string>
+    <string name="step_electrical_4">ಆರ್ಕ್ ಫ್ಲ್ಯಾಶ್ ಸೂಟ್ ಧರಿಸಿ</string>
+
+    <!-- ಕಾಂಕ್ರೀಟ್ ಹಂತಗಳು -->
+    <string name="step_concrete_1">ಕಣ್ಣಿನ ರಕ್ಷಣೆ ಧರಿಸಿ</string>
+    <string name="step_concrete_2">ಫಾರ್ಮ್‌ವರ್ಕ್ ಅನ್ನು ಪರೀಕ್ಷಿಸಿ</string>
+    <string name="step_concrete_3">ಕಾಂಕ್ರೀಟ್ ವೈಬ್ರೇಟರ್‌ಗಳನ್ನು ಅಳವಡಿಸಿ</string>
+    <string name="step_concrete_4">ರಬ್ಬರ್ ಕೈಗವಸುಗಳನ್ನು ಧರಿಸಿ</string>
+    <string name="step_concrete_5">ಧೂಳಿನ ಮಾಸ್ಕ್ ಧರಿಸಿ</string>
+
+    <!-- ಅಗೆಯುವ ಹಂತಗಳು -->
+    <string name="step_excavation_1">ಮಣ್ಣಿನ ಸ್ಥಿರತೆಯನ್ನು ಪರೀಕ್ಷಿಸಿ</string>
+    <string name="step_excavation_2">ಸುರಕ್ಷತಾ ತಡೆಗೋಡೆಗಳನ್ನು ಅಳವಡಿಸಿ</string>
+    <string name="step_excavation_3">ಭೂಗತ ಸೌಕರ್ಯಗಳನ್ನು ಪರೀಕ್ಷಿಸಿ</string>
+    <string name="step_excavation_4">ಟ್ರೆಂಡ್ ಶೋರಿಂಗ್ ಅನ್ನು ಪರೀಕ್ಷಿಸಿ</string>
+
+    <!-- ಯುಐ ಲೇಬಲ್‌ಗಳು -->
+    <string name="progress">ಪ್ರಗತಿ</string>
+    <string name="modules">%1$d/%2$d ಮಾಡ್ಯೂಲ್‌ಗಳು</string>
+    <string name="worker_placeholder">ಕೆಲಸಗಾರ</string>
+
+    <!-- ಘಟನೆ ಟ್ಯಾಗ್‌ಗಳು -->
+    <string name="tag_fall">ಬೀಳುವುದು</string>
+    <string name="tag_slip">ಜಾರುವುದು</string>
+    <string name="tag_equipment">ಉಪಕರಣದ ವೈಫಲ್ಯ</string>
+    <string name="tag_electrical">ವಿದ್ಯುತ್</string>
+    <string name="tag_other">ಇತರೆ</string>
+
+    <!-- ರಸಪ್ರಶ್ನೆ ವಿಷಯ -->
+    <string name="quiz_q1">ವೆಲ್ಡಿಂಗ್‌ಗಾಗಿ ನಿಮ್ಮ ಕಣ್ಣುಗಳನ್ನು ರಕ್ಷಿಸಲು ಯಾವ ಗೇರ್ ಅತ್ಯಗತ್ಯ?</string>
+    <string name="quiz_q1_o1">ಬಿಸಿಲು ಕನ್ನಡಕ</string>
+    <string name="quiz_q1_o2">ವೆಲ್ಡಿಂಗ್ ಹೆಲ್ಮೆಟ್</string>
+    <string name="quiz_q1_o3">ಸುರಕ್ಷತಾ ಕನ್ನಡಕ</string>
+    <string name="quiz_q1_o4">ಯಾವುದೂ ಇಲ್ಲ</string>
+
+    <string name="quiz_q2">ಆರ್ಕ್ ವೆಲ್ಡಿಂಗ್‌ನಲ್ಲಿ ಸಾಮಾನ್ಯ ಅಪಾಯ ಯಾವುದು?</string>
+    <string name="quiz_q2_o1">ಫ್ರಾಸ್ಟ್‌ಬೈಟ್</string>
+    <string name="quiz_q2_o2">ವಿದ್ಯುತ್ ಆಘಾತ</string>
+    <string name="quiz_q2_o3">ನೀರಿನಲ್ಲಿ ಮುಳುಗುವುದು</string>
+    <string name="quiz_q2_o4">ಬೀಳುವುದು</string>
+
+    <string name="quiz_q3">ಎತ್ತರದಲ್ಲಿ ಕೆಲಸ ಪ್ರಾರಂಭಿಸುವ ಮೊದಲು ನೀವು ಮೊದಲು ಮಾಡಬೇಕಾದದ್ದು ಏನು?</string>
+    <string name="quiz_q3_o1">ಹಾರ್ನೆಸ್ ಅನ್ನು ಪರೀಕ್ಷಿಸಿ</string>
+    <string name="quiz_q3_o2">ಹತ್ತಲು ಪ್ರಾರಂಭಿಸಿ</string>
+    <string name="quiz_q3_o3">ನಿಮ್ಮ ಮೇಲ್ವಿಚಾರಕರನ್ನು ಕರೆಯಿರಿ</string>
+    <string name="quiz_q3_o4">ಹವಾಮಾನವನ್ನು ಪರೀಕ್ಷಿಸಿ</string>
+
+    <string name="quiz_q4">ಹಾರ್ನೆಸ್ ಇಲ್ಲದೆ ಗರಿಷ್ಠ ಎಷ್ಟು ಎತ್ತರಕ್ಕೆ ಅನುಮತಿ ಇದೆ?</string>
+    <string name="quiz_q4_o1">10 ಮೀಟರ್</string>
+    <string name="quiz_q4_o2">0 ಮೀಟರ್</string>
+    <string name="quiz_q4_o3">5 ಮೀಟರ್</string>
+    <string name="quiz_q4_o4">2 ಮೀಟರ್</string>
+
+    <!-- ವಿದ್ಯುತ್ ರಸಪ್ರಶ್ನೆ -->
+    <string name="quiz_q_elec_1">ವಿದ್ಯುತ್ ನಿರ್ವಹಣೆಯಲ್ಲಿ ಮೊದಲ ಹಂತ ಯಾವುದು?</string>
+    <string name="quiz_q_elec_1_o1">ದುರಸ್ತಿ ಪ್ರಾರಂಭಿಸಿ</string>
+    <string name="quiz_q_elec_1_o2">ವಿದ್ಯುತ್ ಪ್ರತ್ಯೇಕಿಸಿ</string>
+    <string name="quiz_q_elec_1_o3">ಸ್ನೇಹಿತನಿಗೆ ಕರೆ ಮಾಡಿ</string>
+    <string name="quiz_q_elec_1_o4">ನೀರನ್ನು ಬಳಸಿ</string>
+
+    <string name="quiz_q_elec_2">ವಿದ್ಯುತ್ ಕೆಲಸಕ್ಕೆ ಯಾವ ಉಪಕರಣ ಸುರಕ್ಷಿತವಾಗಿದೆ?</string>
+    <string name="quiz_q_elec_2_o1">ಸ್ಟೀಲ್ ಇಕ್ಕಳ</string>
+    <string name="quiz_q_elec_2_o2">ಇನ್ಸುಲೇಟೆಡ್ ಸ್ಕ್ರೂಡ್ರೈವರ್</string>
+    <string name="quiz_q_elec_2_o3">ಒದ್ದೆ ಬಟ್ಟೆ</string>
+    <string name="quiz_q_elec_2_o4">ಬರಿಗೈ</string>
+
+    <!-- ಕಾಂಕ್ರೀಟ್ ರಸಪ್ರಶ್ನೆ -->
+    <string name="quiz_q_conc_1">ಕಾಂಕ್ರೀಟ್ ಕೆಲಸದ ಸಮಯದಲ್ಲಿ ಕಣ್ಣಿನ ರಕ್ಷಣೆಯನ್ನು ಏಕೆ ಬಳಸಬೇಕು?</string>
+    <string name="quiz_q_conc_1_o1">ಸ್ಟೈಲ್ ಆಗಿ ಕಾಣಲು</string>
+    <string name="quiz_q_conc_1_o2">ಸಿಮೆಂಟ್ ಧೂಳು/ಚಿತ್ತೆಗಳಿಂದ ರಕ್ಷಿಸಲು</string>
+    <string name="quiz_q_conc_1_o3">ಸೂರ್ಯನ ರಕ್ಷಣೆ</string>
+    <string name="quiz_q_conc_1_o4">ಯಾವುದೂ ಇಲ್ಲ</string>
+
+    <!-- ಅಗೆಯುವ ರಸಪ್ರಶ್ನೆ -->
+    <string name="quiz_q_exca_1">ಟ್ರೆಂಡ್ ಕುಸಿತವನ್ನು ಯಾವುದು ತಡೆಯುತ್ತದೆ?</string>
+    <string name="quiz_q_exca_1_o1">ಟ್ರೆಂಡ್ ಶೋರಿಂಗ್</string>
+    <string name="quiz_q_exca_1_o2">ದೂರ ನಿಲ್ಲುವುದು</string>
+    <string name="quiz_q_exca_1_o3">ಹೊರಗೆ ಜಿಗಿಯುವುದು</string>
+    <string name="quiz_q_exca_1_o4">ಮಳೆ</string>
+</resources>

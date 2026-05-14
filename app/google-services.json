@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "61235869867",
+    "project_id": "anmolananthraj2004",
+    "storage_bucket": "anmolananthraj2004.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:61235869867:android:008ee8501abe6ce6ffdfee",
+        "android_client_info": {
+          "package_name": "com.rakshakavach.worker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDesdmZFiD-zTeAEP00fg5BriasVhe6rxI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
