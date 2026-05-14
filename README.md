@@ -1,0 +1,1 @@
+Raksha-Kavach is an Android-based worker safety and risk awareness application designed for construction and industrial workers. The app provides task-specific safety guidance, PPE checklists, risk warnings, multilingual support, quizzes, and incident reporting to encourage safe working practices and reduce workplace accidents.
